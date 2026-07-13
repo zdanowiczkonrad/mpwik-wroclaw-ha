@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MPWiK Wrocław (eBOK)",
+        "description": "Zaloguj się adresem e-mail i hasłem do eBOK. Home Assistant musi łączyć się z portalu z łącza domowego — logowania z adresów IP centrów danych/VPN są odrzucane przez reCAPTCHA.",
+        "data": {
+          "email": "E-mail",
+          "password": "Hasło"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Ponowne logowanie MPWiK Wrocław",
+        "description": "Podaj aktualne hasło dla {email}.",
+        "data": {
+          "password": "Hasło"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Nieprawidłowy e-mail lub hasło.",
+      "cannot_connect": "Nie można połączyć się z eBOK (reCAPTCHA mogła odrzucić żądanie — zobacz dokumentację)."
+    },
+    "abort": {
+      "already_configured": "To konto eBOK jest już skonfigurowane.",
+      "reauth_successful": "Ponowne logowanie zakończone sukcesem."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje MPWiK Wrocław",
+        "description": "Ustaw taryfy za dostarczenie wody i odprowadzenie ścieków (PLN za m³). Zaznacz podliczniki (np. ogrodowy), aby nie były rozliczane osobno; ich zużycie jest już odejmowane od ilości ścieków punktu nadrzędnego.",
+        "data": {
+          "water_rate": "Cena dostarczenia wody (PLN/m³)",
+          "sewage_rate": "Cena odprowadzenia ścieków (PLN/m³)",
+          "submeter_points": "Podliczniki (tylko do odliczenia)",
+          "scan_interval": "Częstotliwość odświeżania (godziny)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "meter_reading": { "name": "Stan wodomierza" },
+      "last_daily_usage": { "name": "Ostatnie zużycie dobowe" },
+      "month_usage": { "name": "Zużycie w tym miesiącu" },
+      "month_average": { "name": "Średnia dobowa w tym miesiącu" },
+      "month_forecast": { "name": "Prognoza na ten miesiąc" },
+      "meter_serial": { "name": "Numer fabryczny wodomierza" },
+      "meter_diameter": { "name": "Średnica wodomierza" },
+      "meter_legalization": { "name": "Termin legalizacji wodomierza" },
+      "meter_installed": { "name": "Data montażu wodomierza" },
+      "submeter_usage": { "name": "Zużycie podlicznika (w tym miesiącu)" },
+      "billed_water": { "name": "Rozliczana ilość wody (w tym miesiącu)" },
+      "billed_sewage": { "name": "Rozliczana ilość ścieków (w tym miesiącu)" },
+      "cost_water": { "name": "Koszt wody (w tym miesiącu)" },
+      "cost_sewage": { "name": "Koszt ścieków (w tym miesiącu)" },
+      "cost_total": { "name": "Koszt całkowity (w tym miesiącu)" },
+      "balance": { "name": "Saldo" },
+      "liabilities": { "name": "Należności bieżące" },
+      "overpayment": { "name": "Nadpłata" },
+      "last_invoice_amount": { "name": "Kwota ostatniej faktury" },
+      "last_invoice_due": { "name": "Termin płatności ostatniej faktury" },
+      "last_invoice_status": { "name": "Status ostatniej faktury" }
+    },
+    "number": {
+      "water_rate": { "name": "Cena dostarczenia wody" },
+      "sewage_rate": { "name": "Cena odprowadzenia ścieków" }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MPWiK Wrocław (eBOK)",
+        "description": "Log in with your eBOK e-mail and password. Home Assistant must reach the portal from a residential connection — logins from datacenter/VPN IPs are rejected by reCAPTCHA.",
+        "data": {
+          "email": "E-mail",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate MPWiK Wrocław",
+        "description": "Enter the current password for {email}.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid e-mail or password.",
+      "cannot_connect": "Could not reach eBOK (reCAPTCHA may have rejected the request — see the docs)."
+    },
+    "abort": {
+      "already_configured": "This eBOK account is already configured.",
+      "reauth_successful": "Re-authentication was successful."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "MPWiK Wrocław options",
+        "description": "Set the water-supply and sewage tariffs (PLN per m³). Mark any garden/deduction submeters so they are not billed on their own; their usage is already deducted from the parent point's sewage volume.",
+        "data": {
+          "water_rate": "Water supply rate (PLN/m³)",
+          "sewage_rate": "Sewage disposal rate (PLN/m³)",
+          "submeter_points": "Deduction-only submeter points",
+          "scan_interval": "Update interval (hours)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "meter_reading": { "name": "Meter reading" },
+      "last_daily_usage": { "name": "Last daily usage" },
+      "month_usage": { "name": "This month usage" },
+      "month_average": { "name": "This month daily average" },
+      "month_forecast": { "name": "This month forecast" },
+      "meter_serial": { "name": "Meter serial number" },
+      "meter_diameter": { "name": "Meter diameter" },
+      "meter_legalization": { "name": "Meter legalization date" },
+      "meter_installed": { "name": "Meter install date" },
+      "submeter_usage": { "name": "Submeter usage (this month)" },
+      "billed_water": { "name": "Billed water volume (this month)" },
+      "billed_sewage": { "name": "Billed sewage volume (this month)" },
+      "cost_water": { "name": "Water cost (this month)" },
+      "cost_sewage": { "name": "Sewage cost (this month)" },
+      "cost_total": { "name": "Total cost (this month)" },
+      "balance": { "name": "Balance" },
+      "liabilities": { "name": "Current liabilities" },
+      "overpayment": { "name": "Overpayment" },
+      "last_invoice_amount": { "name": "Last invoice amount" },
+      "last_invoice_due": { "name": "Last invoice due date" },
+      "last_invoice_status": { "name": "Last invoice status" }
+    },
+    "number": {
+      "water_rate": { "name": "Water supply rate" },
+      "sewage_rate": { "name": "Sewage disposal rate" }
+    }
+  }
+}

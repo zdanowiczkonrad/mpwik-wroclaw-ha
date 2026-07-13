@@ -1,0 +1,12 @@
+{
+  "domain": "mpwik_wroclaw",
+  "name": "MPWiK Wrocław (eBOK)",
+  "codeowners": ["@zdanowiczkonrad"],
+  "config_flow": true,
+  "documentation": "https://github.com/zdanowiczkonrad/mpwik-wroclaw-ha",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/zdanowiczkonrad/mpwik-wroclaw-ha/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
